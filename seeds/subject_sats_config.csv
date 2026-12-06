@@ -1,0 +1,8 @@
+subject_name,is_scorable_academic_subject,is_national_sats_subject,benchmark_curve,notes
+Maths,true,true,mathematics,Mapped directly to 2025 DfE KS2 Mathematics scaled score conversion table (110 marks)
+English,true,true,english_combined,Mapped to equal-weighted average of 2025 DfE KS2 English Reading (50 marks) and English GPS (70 marks) conversion tables
+Science,true,false,ks2_composite,No national KS2 SATs scaled score table; mapped to composite KS2 percentage benchmark curve
+Verbal Reasoning,true,false,ks2_composite,11+ reasoning subject; mapped to composite KS2 percentage benchmark curve
+Non-Verbal Reasoning,true,false,ks2_composite,11+ reasoning subject; mapped to composite KS2 percentage benchmark curve
+Screeners,false,false,none,"Excluded from SATs scoring — timed diagnostic/fluency screeners (high no-attempt & sub-3s/question rates, mismatched year groups)"
+Wellbeing,false,false,none,Excluded from SATs scoring — style='survey' non-academic pupil wellbeing questionnaire

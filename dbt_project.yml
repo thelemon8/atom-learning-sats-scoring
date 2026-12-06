@@ -1,0 +1,47 @@
+name: 'atom_sats_scoring'
+version: '1.0.0'
+config-version: 2
+
+profile: 'atom_sats_scoring'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+seeds:
+  atom_sats_scoring:
+    ks2_sats_scaled_score_conversion:
+      +column_types:
+        exam_year: int64
+        published_on: date
+        sats_paper: string
+        subject_name: string
+        raw_score: int64
+        max_raw_score: int64
+        pct_score: float64
+        scaled_score: int64
+        is_below_minimum_threshold: bool
+        source_url: string
+    subject_sats_config:
+      +column_types:
+        subject_name: string
+        is_scorable_academic_subject: bool
+        is_national_sats_subject: bool
+        benchmark_curve: string
+        notes: string
+
+models:
+  atom_sats_scoring:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: table
+    marts:
+      +materialized: table

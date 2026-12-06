@@ -1,0 +1,69 @@
+version: 2
+
+seeds:
+  - name: ks2_sats_scaled_score_conversion
+    description: >
+      Official 2025 UK Department for Education (Standards and Testing Agency) Key Stage 2
+      raw-to-scaled score conversion tables (80-120 scale) for Mathematics (110 marks),
+      English Reading (50 marks), and English Grammar, Punctuation and Spelling (70 marks).
+      Raw scores 0-2 receive no official scaled score (is_below_minimum_threshold = true).
+    columns:
+      - name: exam_year
+        description: KS2 national test year (e.g. 2025). Allows versioned annual updates.
+        tests:
+          - not_null
+      - name: sats_paper
+        description: Official STA paper name (Mathematics, English Reading, English GPS).
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Mathematics', 'English Reading', 'English GPS']
+      - name: subject_name
+        description: Corresponding Atom Learning subject_name.
+        tests:
+          - not_null
+      - name: raw_score
+        description: Integer raw marks achieved on the KS2 paper (0 to max_raw_score).
+        tests:
+          - not_null
+      - name: max_raw_score
+        description: Maximum possible marks on the KS2 paper (110, 50, or 70).
+        tests:
+          - not_null
+      - name: pct_score
+        description: Exact percentage of maximum marks (raw_score / max_raw_score).
+        tests:
+          - not_null
+      - name: scaled_score
+        description: Official DfE scaled score on 80-120 scale (NULL for raw scores 0-2).
+      - name: is_below_minimum_threshold
+        description: True for raw scores 0-2 where DfE awards no scaled score.
+        tests:
+          - not_null
+
+  - name: subject_sats_config
+    description: >
+      Declarative configuration mapping Atom Learning subjects to SATs scoring eligibility
+      and benchmark conversion curves. Extensible without modifying downstream SQL.
+    columns:
+      - name: subject_name
+        description: Subject name matching course_hierarchy.subject_name.
+        tests:
+          - not_null
+          - unique
+      - name: is_scorable_academic_subject
+        description: Whether the subject should receive a SATs score (false for Wellbeing survey).
+        tests:
+          - not_null
+      - name: is_national_sats_subject
+        description: Whether DfE publishes an official KS2 SATs conversion table for this subject.
+        tests:
+          - not_null
+      - name: benchmark_curve
+        description: Conversion curve key used to map percentage score to 80-120 scale.
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['mathematics', 'english_combined', 'ks2_composite', 'none']

@@ -1,0 +1,467 @@
+exam_year,published_on,sats_paper,subject_name,raw_score,max_raw_score,pct_score,scaled_score,is_below_minimum_threshold,source_url
+2025,2025-07-08,English GPS,English,0,70,0.0,,true,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,1,70,0.014286,,true,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,2,70,0.028571,,true,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,3,70,0.042857,80,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,4,70,0.057143,80,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,5,70,0.071429,82,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,6,70,0.085714,83,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,7,70,0.1,84,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,8,70,0.114286,85,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,9,70,0.128571,86,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,10,70,0.142857,86,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,11,70,0.157143,87,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,12,70,0.171429,88,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,13,70,0.185714,89,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,14,70,0.2,89,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,15,70,0.214286,90,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,16,70,0.228571,90,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,17,70,0.242857,91,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,18,70,0.257143,92,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,19,70,0.271429,92,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,20,70,0.285714,93,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,21,70,0.3,93,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,22,70,0.314286,94,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,23,70,0.328571,94,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,24,70,0.342857,95,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,25,70,0.357143,95,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,26,70,0.371429,96,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,27,70,0.385714,96,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,28,70,0.4,97,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,29,70,0.414286,97,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,30,70,0.428571,98,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,31,70,0.442857,98,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,32,70,0.457143,98,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,33,70,0.471429,99,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,34,70,0.485714,99,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,35,70,0.5,100,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,36,70,0.514286,100,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,37,70,0.528571,101,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,38,70,0.542857,101,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,39,70,0.557143,102,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,40,70,0.571429,102,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,41,70,0.585714,103,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,42,70,0.6,103,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,43,70,0.614286,104,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,44,70,0.628571,104,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,45,70,0.642857,105,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,46,70,0.657143,105,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,47,70,0.671429,106,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,48,70,0.685714,106,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,49,70,0.7,107,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,50,70,0.714286,108,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,51,70,0.728571,108,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,52,70,0.742857,109,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,53,70,0.757143,109,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,54,70,0.771429,110,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,55,70,0.785714,111,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,56,70,0.8,111,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,57,70,0.814286,112,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,58,70,0.828571,113,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,59,70,0.842857,114,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,60,70,0.857143,115,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,61,70,0.871429,116,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,62,70,0.885714,117,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,63,70,0.9,118,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,64,70,0.914286,119,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,65,70,0.928571,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,66,70,0.942857,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,67,70,0.957143,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,68,70,0.971429,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,69,70,0.985714,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English GPS,English,70,70,1.0,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,0,50,0.0,,true,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,1,50,0.02,,true,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,2,50,0.04,,true,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,3,50,0.06,80,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,4,50,0.08,80,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,5,50,0.1,82,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,6,50,0.12,83,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,7,50,0.14,84,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,8,50,0.16,85,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,9,50,0.18,86,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,10,50,0.2,87,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,11,50,0.22,88,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,12,50,0.24,89,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,13,50,0.26,89,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,14,50,0.28,90,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,15,50,0.3,91,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,16,50,0.32,92,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,17,50,0.34,92,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,18,50,0.36,93,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,19,50,0.38,94,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,20,50,0.4,95,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,21,50,0.42,95,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,22,50,0.44,96,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,23,50,0.46,97,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,24,50,0.48,97,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,25,50,0.5,98,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,26,50,0.52,99,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,27,50,0.54,99,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,28,50,0.56,100,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,29,50,0.58,101,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,30,50,0.6,101,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,31,50,0.62,102,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,32,50,0.64,103,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,33,50,0.66,104,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,34,50,0.68,104,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,35,50,0.7,105,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,36,50,0.72,106,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,37,50,0.74,107,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,38,50,0.76,108,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,39,50,0.78,109,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,40,50,0.8,110,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,41,50,0.82,111,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,42,50,0.84,112,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,43,50,0.86,113,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,44,50,0.88,114,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,45,50,0.9,116,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,46,50,0.92,117,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,47,50,0.94,119,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,48,50,0.96,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,49,50,0.98,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,English Reading,English,50,50,1.0,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,0,110,0.0,,true,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,1,110,0.009091,,true,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,2,110,0.018182,,true,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,3,110,0.027273,80,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,4,110,0.036364,80,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,5,110,0.045455,80,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,6,110,0.054545,81,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,7,110,0.063636,82,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,8,110,0.072727,83,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,9,110,0.081818,84,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,10,110,0.090909,84,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,11,110,0.1,85,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,12,110,0.109091,85,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,13,110,0.118182,86,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,14,110,0.127273,86,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,15,110,0.136364,87,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,16,110,0.145455,87,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,17,110,0.154545,88,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,18,110,0.163636,88,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,19,110,0.172727,89,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,20,110,0.181818,89,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,21,110,0.190909,89,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,22,110,0.2,90,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,23,110,0.209091,90,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,24,110,0.218182,91,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,25,110,0.227273,91,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,26,110,0.236364,91,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,27,110,0.245455,92,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,28,110,0.254545,92,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,29,110,0.263636,92,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,30,110,0.272727,92,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,31,110,0.281818,93,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,32,110,0.290909,93,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,33,110,0.3,93,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,34,110,0.309091,94,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,35,110,0.318182,94,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,36,110,0.327273,94,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,37,110,0.336364,94,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,38,110,0.345455,95,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,39,110,0.354545,95,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,40,110,0.363636,95,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,41,110,0.372727,95,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,42,110,0.381818,96,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,43,110,0.390909,96,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,44,110,0.4,96,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,45,110,0.409091,96,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,46,110,0.418182,97,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,47,110,0.427273,97,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,48,110,0.436364,97,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,49,110,0.445455,97,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,50,110,0.454545,98,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,51,110,0.463636,98,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,52,110,0.472727,98,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,53,110,0.481818,98,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,54,110,0.490909,99,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,55,110,0.5,99,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,56,110,0.509091,99,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,57,110,0.518182,99,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,58,110,0.527273,100,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,59,110,0.536364,100,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,60,110,0.545455,100,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,61,110,0.554545,100,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,62,110,0.563636,101,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,63,110,0.572727,101,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,64,110,0.581818,101,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,65,110,0.590909,101,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,66,110,0.6,102,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,67,110,0.609091,102,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,68,110,0.618182,102,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,69,110,0.627273,102,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,70,110,0.636364,102,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,71,110,0.645455,103,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,72,110,0.654545,103,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,73,110,0.663636,103,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,74,110,0.672727,103,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,75,110,0.681818,104,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,76,110,0.690909,104,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,77,110,0.7,104,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,78,110,0.709091,105,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,79,110,0.718182,105,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,80,110,0.727273,105,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,81,110,0.736364,105,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,82,110,0.745455,106,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,83,110,0.754545,106,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,84,110,0.763636,106,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,85,110,0.772727,106,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,86,110,0.781818,107,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,87,110,0.790909,107,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,88,110,0.8,107,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,89,110,0.809091,108,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,90,110,0.818182,108,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,91,110,0.827273,108,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,92,110,0.836364,109,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,93,110,0.845455,109,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,94,110,0.854545,109,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,95,110,0.863636,110,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,96,110,0.872727,110,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,97,110,0.881818,111,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,98,110,0.890909,111,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,99,110,0.9,112,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,100,110,0.909091,112,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,101,110,0.918182,113,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,102,110,0.927273,113,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,103,110,0.936364,114,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,104,110,0.945455,115,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,105,110,0.954545,116,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,106,110,0.963636,117,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,107,110,0.972727,118,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,108,110,0.981818,119,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,109,110,0.990909,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2025,2025-07-08,Mathematics,Maths,110,110,1.0,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2025-scaled-scores/2025-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,0,70,0.0,,true,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,1,70,0.014286,,true,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,2,70,0.028571,,true,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,3,70,0.042857,80,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,4,70,0.057143,81,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,5,70,0.071429,82,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,6,70,0.085714,83,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,7,70,0.1,84,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,8,70,0.114286,85,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,9,70,0.128571,86,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,10,70,0.142857,87,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,11,70,0.157143,87,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,12,70,0.171429,88,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,13,70,0.185714,89,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,14,70,0.2,90,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,15,70,0.214286,90,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,16,70,0.228571,91,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,17,70,0.242857,91,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,18,70,0.257143,92,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,19,70,0.271429,92,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,20,70,0.285714,93,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,21,70,0.3,94,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,22,70,0.314286,94,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,23,70,0.328571,95,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,24,70,0.342857,95,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,25,70,0.357143,95,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,26,70,0.371429,96,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,27,70,0.385714,96,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,28,70,0.4,97,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,29,70,0.414286,97,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,30,70,0.428571,98,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,31,70,0.442857,98,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,32,70,0.457143,99,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,33,70,0.471429,99,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,34,70,0.485714,100,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,35,70,0.5,100,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,36,70,0.514286,100,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,37,70,0.528571,101,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,38,70,0.542857,101,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,39,70,0.557143,102,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,40,70,0.571429,102,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,41,70,0.585714,103,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,42,70,0.6,103,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,43,70,0.614286,104,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,44,70,0.628571,104,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,45,70,0.642857,105,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,46,70,0.657143,105,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,47,70,0.671429,106,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,48,70,0.685714,106,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,49,70,0.7,107,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,50,70,0.714286,107,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,51,70,0.728571,108,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,52,70,0.742857,108,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,53,70,0.757143,109,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,54,70,0.771429,109,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,55,70,0.785714,110,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,56,70,0.8,111,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,57,70,0.814286,111,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,58,70,0.828571,112,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,59,70,0.842857,113,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,60,70,0.857143,114,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,61,70,0.871429,115,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,62,70,0.885714,116,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,63,70,0.9,117,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,64,70,0.914286,118,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,65,70,0.928571,119,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,66,70,0.942857,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,67,70,0.957143,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,68,70,0.971429,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,69,70,0.985714,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English GPS,English,70,70,1.0,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,0,50,0.0,,true,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,1,50,0.02,,true,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,2,50,0.04,,true,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,3,50,0.06,81,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,4,50,0.08,82,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,5,50,0.1,84,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,6,50,0.12,85,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,7,50,0.14,86,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,8,50,0.16,87,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,9,50,0.18,88,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,10,50,0.2,89,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,11,50,0.22,90,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,12,50,0.24,91,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,13,50,0.26,92,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,14,50,0.28,93,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,15,50,0.3,93,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,16,50,0.32,94,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,17,50,0.34,95,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,18,50,0.36,95,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,19,50,0.38,96,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,20,50,0.4,97,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,21,50,0.42,98,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,22,50,0.44,98,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,23,50,0.46,99,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,24,50,0.48,99,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,25,50,0.5,100,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,26,50,0.52,101,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,27,50,0.54,101,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,28,50,0.56,102,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,29,50,0.58,103,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,30,50,0.6,103,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,31,50,0.62,104,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,32,50,0.64,105,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,33,50,0.66,106,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,34,50,0.68,106,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,35,50,0.7,107,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,36,50,0.72,108,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,37,50,0.74,109,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,38,50,0.76,109,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,39,50,0.78,110,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,40,50,0.8,111,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,41,50,0.82,112,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,42,50,0.84,113,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,43,50,0.86,114,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,44,50,0.88,116,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,45,50,0.9,117,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,46,50,0.92,118,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,47,50,0.94,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,48,50,0.96,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,49,50,0.98,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,English Reading,English,50,50,1.0,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,0,110,0.0,,true,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,1,110,0.009091,,true,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,2,110,0.018182,,true,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,3,110,0.027273,80,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,4,110,0.036364,80,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,5,110,0.045455,80,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,6,110,0.054545,80,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,7,110,0.063636,81,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,8,110,0.072727,82,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,9,110,0.081818,83,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,10,110,0.090909,83,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,11,110,0.1,84,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,12,110,0.109091,85,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,13,110,0.118182,85,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,14,110,0.127273,86,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,15,110,0.136364,86,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,16,110,0.145455,87,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,17,110,0.154545,87,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,18,110,0.163636,88,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,19,110,0.172727,88,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,20,110,0.181818,89,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,21,110,0.190909,89,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,22,110,0.2,90,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,23,110,0.209091,90,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,24,110,0.218182,90,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,25,110,0.227273,91,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,26,110,0.236364,91,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,27,110,0.245455,92,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,28,110,0.254545,92,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,29,110,0.263636,92,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,30,110,0.272727,93,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,31,110,0.281818,93,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,32,110,0.290909,93,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,33,110,0.3,94,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,34,110,0.309091,94,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,35,110,0.318182,94,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,36,110,0.327273,94,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,37,110,0.336364,95,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,38,110,0.345455,95,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,39,110,0.354545,95,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,40,110,0.363636,96,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,41,110,0.372727,96,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,42,110,0.381818,96,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,43,110,0.390909,96,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,44,110,0.4,97,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,45,110,0.409091,97,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,46,110,0.418182,97,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,47,110,0.427273,97,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,48,110,0.436364,98,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,49,110,0.445455,98,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,50,110,0.454545,98,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,51,110,0.463636,98,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,52,110,0.472727,99,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,53,110,0.481818,99,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,54,110,0.490909,99,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,55,110,0.5,99,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,56,110,0.509091,100,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,57,110,0.518182,100,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,58,110,0.527273,100,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,59,110,0.536364,100,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,60,110,0.545455,101,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,61,110,0.554545,101,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,62,110,0.563636,101,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,63,110,0.572727,101,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,64,110,0.581818,101,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,65,110,0.590909,102,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,66,110,0.6,102,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,67,110,0.609091,102,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,68,110,0.618182,102,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,69,110,0.627273,103,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,70,110,0.636364,103,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,71,110,0.645455,103,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,72,110,0.654545,103,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,73,110,0.663636,104,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,74,110,0.672727,104,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,75,110,0.681818,104,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,76,110,0.690909,104,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,77,110,0.7,105,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,78,110,0.709091,105,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,79,110,0.718182,105,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,80,110,0.727273,106,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,81,110,0.736364,106,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,82,110,0.745455,106,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,83,110,0.754545,106,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,84,110,0.763636,107,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,85,110,0.772727,107,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,86,110,0.781818,107,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,87,110,0.790909,108,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,88,110,0.8,108,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,89,110,0.809091,108,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,90,110,0.818182,108,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,91,110,0.827273,109,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,92,110,0.836364,109,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,93,110,0.845455,109,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,94,110,0.854545,110,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,95,110,0.863636,110,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,96,110,0.872727,111,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,97,110,0.881818,111,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,98,110,0.890909,112,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,99,110,0.9,112,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,100,110,0.909091,113,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,101,110,0.918182,113,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,102,110,0.927273,114,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,103,110,0.936364,114,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,104,110,0.945455,115,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,105,110,0.954545,116,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,106,110,0.963636,117,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,107,110,0.972727,118,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,108,110,0.981818,119,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,109,110,0.990909,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables
+2026,2026-07-16,Mathematics,Maths,110,110,1.0,120,false,https://www.gov.uk/government/publications/key-stage-2-tests-2026-scaled-scores/2026-key-stage-2-scaled-score-conversion-tables

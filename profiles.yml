@@ -1,0 +1,12 @@
+atom_sats_scoring:
+  target: prod
+  outputs:
+    prod:
+      type: bigquery
+      method: oauth
+      project: atom-analytics-candidates
+      dataset: abdiaziz_farah
+      location: europe-west2
+      threads: 4
+      priority: interactive
+      job_execution_timeout_seconds: 300
