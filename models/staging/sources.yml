@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: de_raw
+    description: Raw Atom Learning Quest tables in BigQuery.
+    database: atom-analytics-candidates
+    schema: de_raw
+    tables:
+      - name: pupils
+        description: One row per pupil.
+      - name: assessment_sittings
+        description: One row per assessment sitting by a pupil.
+      - name: course_hierarchy
+        description: One row per question placing it in the subject -> topic -> subtopic -> atom hierarchy.
+      - name: responses
+        description: One row per question (or multi-part sub-question) response by a pupil.

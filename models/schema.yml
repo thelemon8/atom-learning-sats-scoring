@@ -1,0 +1,127 @@
+version: 2
+
+models:
+  - name: stg_pupils
+    description: Active (non-deleted) pupils from de_raw.pupils.
+    columns:
+      - name: pupil_id
+        tests:
+          - not_null
+          - unique
+
+  - name: stg_course_hierarchy
+    description: 1:1 question-to-subject curriculum hierarchy enriched with subject_sats_config.
+    columns:
+      - name: question_id
+        tests:
+          - not_null
+          - unique
+      - name: subject_id
+        tests:
+          - not_null
+      - name: subject_name
+        tests:
+          - not_null
+
+  - name: stg_assessment_sittings
+    description: Cleaned assessment sitting metadata from de_raw.assessment_sittings.
+    columns:
+      - name: session_id
+        tests:
+          - not_null
+          - unique
+
+  - name: stg_responses
+    description: Cleaned question/sub-question response records from de_raw.responses.
+    columns:
+      - name: response_id
+        tests:
+          - not_null
+          - unique
+
+  - name: stg_sats_conversion_curve
+    description: 0..100 integer percentage lookup table per benchmark_curve derived from 2025 GOV.UK KS2 tables.
+    columns:
+      - name: benchmark_curve
+        tests:
+          - not_null
+      - name: pct_int
+        tests:
+          - not_null
+      - name: scaled_score
+        tests:
+          - not_null
+
+  - name: int_question_scores
+    description: >
+      Incremental question-level score table (grain: session_id, question_id).
+      Aggregates multi-part/multi-select sub-responses into a single 0.0-1.0 partial-credit mark.
+    columns:
+      - name: session_id
+        tests:
+          - not_null
+      - name: question_id
+        tests:
+          - not_null
+      - name: question_mark
+        tests:
+          - not_null
+
+  - name: int_sitting_scores
+    description: Valid, completed, scorable academic sittings with raw percentage and 80-120 SATs score.
+    columns:
+      - name: session_id
+        tests:
+          - not_null
+          - unique
+      - name: sitting_sats_score
+        tests:
+          - not_null
+
+  - name: dq_quarantined_sessions
+    description: Audit table of all response-bearing sessions excluded from SATs scoring with reason codes.
+    columns:
+      - name: session_id
+        tests:
+          - not_null
+          - unique
+      - name: quarantine_reason
+        tests:
+          - not_null
+
+  - name: fct_pupil_subject_sats_history
+    description: >
+      Point-in-time SCD2-style ledger of every pupil's SATs score progression per subject.
+      Supports exact point-in-time reconstruction via effective_from / effective_to intervals.
+    columns:
+      - name: session_id
+        tests:
+          - not_null
+          - unique
+      - name: pupil_id
+        tests:
+          - not_null
+      - name: subject_id
+        tests:
+          - not_null
+      - name: cumulative_sats_score
+        tests:
+          - not_null
+      - name: effective_from
+        tests:
+          - not_null
+
+  - name: mart_pupil_subject_sats_current
+    description: >
+      Production OLTP-ready serving table (grain: pupil_id, subject_id) scaffolding every active
+      pupil across every scorable academic subject.
+    columns:
+      - name: pupil_id
+        tests:
+          - not_null
+      - name: subject_id
+        tests:
+          - not_null
+      - name: sats_standard
+        tests:
+          - not_null
